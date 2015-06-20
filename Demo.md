@@ -6,7 +6,6 @@
 
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.4/jquery.min.js"></script>
 
-
 	<h3>Counting Letters</h3>
 	<em>When you type, the letter count updates.</em>
 
