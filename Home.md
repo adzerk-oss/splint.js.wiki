@@ -1,7 +1,8 @@
-Change the dirty mutable state JavaScript into pure functional bliss with 99.98% pure Splint.
+# Splint.js
 
-New and improved: Now with ClojureScript
+### Change the dirty mutable state JavaScript into pure functional bliss with Splint.js
 
-Basic tutorial to use Splint to create a dynamic functional app starting from basic jQuery.  
+*New and improved: Now with ClojureScript*
 
-http://adzerk.com/blog/2015/06/splint-functional-first-aid-jquery/
+[Basic tutorial](http://adzerk.com/blog/2015/06/splint-functional-first-aid-jquery/) to use Splint to create a dynamic functional app starting from basic jQuery.
+
