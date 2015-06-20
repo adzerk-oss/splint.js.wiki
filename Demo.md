@@ -1,3 +1,5 @@
+### You can copy and paste this into an HTML file on your desktop and view it in the browser. ###
+
 	<style>
 		em {color: #888;}
 	</style>
