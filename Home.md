@@ -2,8 +2,8 @@
 
 ### Transform dirty mutable state JavaScript into pure functional bliss with Splint.js and ClojureScript
 
-**New and improved: Use more ClojureScript functions than even before using familiar JavaScript syntax**
+**New and improved: Use more ClojureScript functions than ever before while enjoying familiar JavaScript syntax**
 
-[Basic tutorial](http://adzerk.com/blog/2015/06/splint-functional-first-aid-jquery/) to use Splint to create a dynamic functional app starting from basic jQuery.
+[Basic tutorial](http://adzerk.com/blog/2015/06/splint-functional-first-aid-jquery/) to use Splint to create a dynamic functional app starting from basic jQuery then refactoring to become more functional.
 
 The easily readable Source Code can really show you so many use cases. Read the function names within, then reference the [ClojureScript Cheat Sheet](http://cljs.info/cheatsheet/) to see how to use the exported functions you may find in the [Source Code](https://github.com/adzerk-oss/splint.js/blob/master/src/splint.cljs).
